@@ -1,0 +1,31 @@
+{
+  "total_rows": 12000,
+  "machine_count": 5,
+  "missing_values_by_column": {
+    "timestamp": 0,
+    "machine_id": 0,
+    "temperature": 0,
+    "vibration": 0,
+    "pressure": 0,
+    "rpm": 0,
+    "motor_current": 0,
+    "operating_state": 0,
+    "fault_type": 0,
+    "fault_episode_id": 0,
+    "is_anomaly": 0,
+    "data_source": 0
+  },
+  "total_missing_values": 0,
+  "duplicate_records": 0,
+  "unparseable_timestamps": 0,
+  "invalid_readings_by_sensor": {
+    "temperature": 0,
+    "vibration": 0,
+    "pressure": 0,
+    "rpm": 0,
+    "motor_current": 0
+  },
+  "total_invalid_readings": 0,
+  "validation_passed": true,
+  "issues": []
+}
